@@ -16,7 +16,6 @@ SIDE      = Founder @ Hacker Studio
 LOCATION  = Katowice, Poland
 SINCE     = 2020  (prev: ING Hubs Poland, COIG)
 FOCUS     = web app pentesting · red teaming · Active Directory · Azure
-TALKS     = web security @ 1753c meetups
 YOUTUBE   = youtube.com/@kamil.bernasinski  (offensive security, in Polish)
  
 kamil@bernasjava:~$ searchsploit --author bernasinski
