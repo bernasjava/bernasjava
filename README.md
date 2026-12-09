@@ -1,6 +1,6 @@
 ```console
 kamil@bernasjava:~$ whoami
-Kamil Bernasiński. Hacking by day, gym rat by night 💻🏋️
+Kamil Bernasiński. Hacking by day, gym rat by night
  
 kamil@bernasjava:~$ cat /etc/motd
  ____                            
