@@ -1,9 +1,31 @@
-- 👋 Hi, I’m Kamil
-- 📫 How to reach me?
+kamil@bernasjava:~$ whoami
+Kamil Bernasiński. Hacking by day, gym rat by night 💻🏋️
 
-   - LinkedIn profile: https://www.linkedin.com/in/kamil-bernasi%C5%84ski-6992611b2/
+kamil@bernasjava:~$ cat /etc/motd
+ ____                            
+| __ )  ___ _ __ _ __   __ _ ___ 
+|  _ \ / _ \ '__| '_ \ / _` / __|
+| |_) |  __/ |  | | | | (_| \__ \
+|____/ \___|_|  |_| |_|\__,_|___/
+offensive security engineer
 
-<!---
-bernasjava/bernasjava is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+kamil@bernasjava:~$ cat ~/.profile
+ROLE      = Senior Offensive Security Engineer @ mBank
+SIDE      = Founder @ Hacker Studio
+LOCATION  = Katowice, Poland
+SINCE     = 2020  (prev: ING Hubs Poland, COIG)
+FOCUS     = web app pentesting · red teaming · Active Directory · Azure
+YOUTUBE   = youtube.com/@kamil.bernasinski  (offensive security, in Polish)
+
+kamil@bernasjava:~$ ls ~/certs
+OSWE  OSCP  CARTP  eWPT
+
+kamil@bernasjava:~$ searchsploit --author bernasinski
+CVE-2024-4190
+CVE-2024-2834
+CVE-2024-2835
+
+kamil@bernasjava:~$ ls ~/links
+guides/  osai-everything-framework  blog  youtube  linkedin
+
+kamil@bernasjava:~$ █
