@@ -19,16 +19,10 @@ FOCUS     = web app pentesting · red teaming · Active Directory · Azure
 TALKS     = web security @ 1753c meetups
 YOUTUBE   = youtube.com/@kamil.bernasinski  (offensive security, in Polish)
  
-kamil@bernasjava:~$ ls ~/certs
-OSWE  OSCP  CARTP  eWPT
- 
 kamil@bernasjava:~$ searchsploit --author bernasinski
 CVE-2024-4190
 CVE-2024-2834
 CVE-2024-2835
- 
-kamil@bernasjava:~$ ls ~/links
-guides/  osai-everything-framework  blog  youtube  linkedin
  
 kamil@bernasjava:~$ █
 ```
